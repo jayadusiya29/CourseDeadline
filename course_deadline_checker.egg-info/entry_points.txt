@@ -1,0 +1,2 @@
+[console_scripts]
+deadline-checker = deadline_checker.cli:main

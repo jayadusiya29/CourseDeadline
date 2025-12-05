@@ -1,0 +1,79 @@
+Metadata-Version: 2.4
+Name: course-deadline-checker
+Version: 0.1.0
+Summary: Automated workflow that monitors LMS portals for assignment deadlines and sends timely reminders
+Author: Course Deadline Checker Team
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: playwright>=1.40.0
+Requires-Dist: beautifulsoup4>=4.12.0
+Requires-Dist: apscheduler>=3.10.0
+Requires-Dist: cryptography>=41.0.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: python-telegram-bot>=20.0
+Requires-Dist: twilio>=8.10.0
+Requires-Dist: hypothesis>=6.90.0
+Requires-Dist: pytest>=7.4.0
+Requires-Dist: lxml>=4.9.0
+Provides-Extra: dev
+Requires-Dist: pytest-cov>=4.1.0; extra == "dev"
+Requires-Dist: black>=23.0.0; extra == "dev"
+Requires-Dist: mypy>=1.7.0; extra == "dev"
+
+# Course Deadline Checker
+
+Automated workflow that monitors LMS portals for assignment deadlines and sends timely reminders.
+
+## Features
+
+- Automatic login to LMS portals (Moodle, Google Classroom, custom portals)
+- Extract assignment information (title, course, due date, status)
+- Identify urgent deadlines (due today, due this week)
+- Detect newly added assignments
+- Send daily summaries via email, WhatsApp, or Telegram
+- Secure credential storage with encryption
+- Customizable notification times
+- Track assignment completion status
+
+## Installation
+
+```bash
+pip install -e .
+```
+
+## Quick Start
+
+1. Initialize the system:
+```bash
+deadline-checker init
+```
+
+2. Start the service:
+```bash
+deadline-checker start
+```
+
+3. Check status:
+```bash
+deadline-checker status
+```
+
+## Documentation
+
+Full documentation will be added as implementation progresses.
+
+## Development
+
+Install development dependencies:
+```bash
+pip install -e ".[dev]"
+```
+
+Run tests:
+```bash
+pytest
+```
+
+## License
+
+TBD
